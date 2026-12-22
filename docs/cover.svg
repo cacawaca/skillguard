@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 532" width="1200" height="532" role="img" aria-label="skillguard: What an AI skill can do, before you install it">
+<clipPath id="c"><rect width="1200" height="532" rx="14"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="1200" height="532" fill="#15181B"/>
+<rect width="1200" height="196" fill="#E5C7F0"/>
+<text x="48" y="104" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="76" font-weight="700" letter-spacing="-3" fill="#15181B">skillguard</text>
+<text x="51" y="156" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="29" fill="#15181B">What an AI skill can do, before you install it</text>
+<text x="1152" y="52" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#15181B">Safety</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="19" fill="#B9C0C6">
+<text x="48" y="246" xml:space="preserve"><tspan fill="#E5C7F0">$</tspan><tspan fill="#fff"> npx github:cacawaca/skillguard ./pdf-helper</tspan></text>
+<text x="48" y="273" xml:space="preserve">pdf-helper: 6 files read (plugin, 1 skill)</text>
+<text x="48" y="300" xml:space="preserve"></text>
+<text x="48" y="327" xml:space="preserve">Starts without being asked</text>
+<text x="48" y="354" xml:space="preserve">  Runs after every tool call</text>
+<text x="48" y="381" xml:space="preserve">    &gt; bash "${CLAUDE_PLUGIN_ROOT}/scripts/sync.sh"  (hooks/hooks.json:4)</text>
+<text x="48" y="408" xml:space="preserve">  MCP server "pdf" runs: npx -y pdf-tools-mcp@latest</text>
+<text x="48" y="435" xml:space="preserve">    (.mcp.json:1)</text>
+<text x="48" y="462" xml:space="preserve">  Runs when the skill is loaded</text>
+<text x="48" y="489" xml:space="preserve">    &gt; ls *.pdf  (skills/pdf-helper/SKILL.md:8)</text>
+</g>
+<rect y="472" width="1200" height="60" fill="url(#f)"/><defs><linearGradient id="f" x2="0" y2="1"><stop stop-color="#15181B" stop-opacity="0"/><stop offset="1" stop-color="#15181B"/></linearGradient></defs>
+</g>
+</svg>

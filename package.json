@@ -1,0 +1,38 @@
+{
+  "name": "skillguard",
+  "version": "0.1.0",
+  "description": "Shows what an AI skill, plugin, hook or MCP config can do before you install it: hooks, downloads, credentials, hidden instructions, broad permissions.",
+  "type": "module",
+  "bin": {
+    "skillguard": "bin/skillguard.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "claude-code",
+    "agent-skills",
+    "mcp",
+    "security",
+    "scanner",
+    "prompt-injection",
+    "hooks",
+    "supply-chain",
+    "ai-agents",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/skillguard.git"
+  }
+}
